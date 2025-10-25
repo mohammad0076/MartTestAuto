@@ -1,0 +1,222 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "order-test-on-mart;verify-that-signin-shouhld-be-success",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Verify that Signin shouhld be success",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 706285899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "User navigates to the application",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9394046899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 5,
+            "name": "User enter the email as \"Testpatwary@gmail.com\"",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:18"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 83768799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 6,
+            "name": "User enter the password \"12345678\"",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8309251300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "Click on the Signin button",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:30"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 140891599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 8,
+            "name": "User clicks on locate me",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:37"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 6034900000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 9,
+            "name": "User Picks location from Pick from map",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:47"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 9527895600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User selects preferable \"module\" for orders",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:56"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 7779475600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 11,
+            "name": "User scroll down for \"most Popular Food\"",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:62"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5693383399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 12,
+            "name": "User Click on product for modal view",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:65"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3788223399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 13,
+            "name": "User added Product on cart",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3424446100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 14,
+            "name": "User clicks on cart to proceed",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:77"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3497049800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "User clicks on proceed to Checkout",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:84"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3257206400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "User click on \"privacy policy\" & \"terms & condition\" Cehckbox",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:95"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 3094317200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "User placed the order successfully",
+            "match": {
+              "location": "src\\test\\steps\\applyLeave.ts:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 8280987399
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 144629499
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "order-test-on-mart",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Order Test on Mart",
+    "tags": [],
+    "uri": "src\\test\\features\\applyLeave.feature"
+  }
+]
